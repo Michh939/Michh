@@ -1,0 +1,219 @@
+:root {
+  --verde-oscuro: #004d00;
+  --verde-medio: #2e8b57;
+  --verde-claro: #98fb98;
+  --blanco: #ffffff;
+  --negro: #000000;
+  --amarillo-suave: #fffacd;
+  --rojo-suave: #ffcccb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-medio));
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--blanco);
+  min-height: 100vh;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.marco {
+  background: rgba(255, 255, 255, 0.12);
+  border: 6px solid var(--verde-claro);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  animation: fadeInUp 1.2s ease-out;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.titulo {
+  text-align: center;
+  color: var(--blanco);
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+  margin-bottom: 15px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+.subtitulo {
+  text-align: center;
+  color: #ccffcc;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.fecha-hora {
+  text-align: center;
+  margin: 15px 0;
+  font-style: italic;
+  color: #d0ffd0;
+  background: rgba(0, 30, 0, 0.3);
+  padding: 8px;
+  border-radius: 8px;
+  display: inline-block;
+  width: 100%;
+}
+
+.anclas-materias ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+  margin: 20px 0;
+}
+.anclas-materias li {
+  display: inline-block;
+  margin: 0 12px;
+}
+.anclas-materias a {
+  color: #aaffaa;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  border-radius: 25px;
+  transition: all 0.3s;
+}
+.anclas-materias a:hover {
+  color: white;
+  border-color: var(--verde-claro);
+  background: rgba(0, 100, 0, 0.3);
+}
+
+.materia-seccion {
+  background: rgba(0, 40, 0, 0.4);
+  padding: 18px;
+  margin: 25px 0;
+  border-left: 5px solid var(--verde-claro);
+  border-radius: 12px;
+  transition: all 0.4s;
+}
+.materia-seccion:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-materia {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 24px;
+  background: var(--verde-claro);
+  color: var(--negro);
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: all 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.btn-materia:hover {
+  background: white;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.formulario {
+  background: rgba(0, 25, 0, 0.5);
+  padding: 25px;
+  border-radius: 18px;
+  max-width: 550px;
+  margin: 30px auto;
+  border: 2px solid var(--verde-claro);
+}
+form label {
+  display: block;
+  margin: 12px 0 6px;
+  color: #ccffcc;
+  font-weight: 500;
+}
+form button {
+  background: var(--verde-claro);
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+form button:hover {
+  background: white;
+  color: var(--verde-oscuro);
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #a0eea0;
+  font-size: 0.95rem;
+}
+
+/* Contenido de materias */
+.contenido-materia h2 {
+  color: #aaffaa;
+  margin: 25px 0 15px;
+  border-bottom: 2px solid var(--verde-claro);
+  padding-bottom: 8px;
+}
+.contenido-materia h3 {
+  color: #ccffcc;
+  margin: 20px 0 10px;
+}
+.contenido-materia p, .contenido-materia li {
+  margin: 10px 0;
+  text-align: justify;
+}
+.contenido-materia ul {
+  padding-left: 25px;
+  margin: 12px 0;
+}
+
+.video-materia {
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.pdf-link {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 12px 28px;
+  background: #005500;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+table, th, td {
+  border: 1px solid rgb(14, 0, 121);
+}
